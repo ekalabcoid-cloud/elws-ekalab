@@ -364,7 +364,8 @@ CC.A['inv.terbit'] = {
 CC._cekBayar = function (ctx, p, j) {
   if (!j.No_Invoice) throw CC.galat('STATE', 'Invoice belum terbit.'); CC.cekKunciRekon(j.ID_Pekerjaan);
   CC.pilih(p.Status_Pembayaran_Customer, ['Belum Dibayar', 'Lunas'], 'Status pembayaran', 'Status_Pembayaran_Customer');
-  if (p.Status_Pembayaran_Customer === 'Lunas') { CC.tanggal(p, 'Tgl_Uang_Masuk', 'Tanggal uang masuk', { wajib: true, takMaju: true }); CC.uang(p, 'Nominal_Uang_Masuk', 'Nominal uang masuk', 1); }
+  if (p.Status_Pembayaran_Customer === 'Lunas') { CC.tanggal(p, 'Tgl_Uang_Masuk', 'Tanggal uang masuk', { wajib: true, takMaju: true }); CC.uang(p, 'Nominal_Uang_Masuk', 'Nominal uang masuk', 1);
+    if (!p.file && !(CC.env.db.get('Log_Finance_Pengiriman', j.ID_Pekerjaan) || {}).URL_Bukti_Bayar_Customer) CC.tolak('Bukti bayar wajib diunggah sebelum order ditandai Lunas.', 'file'); }
 };
 CC.A['inv.bayar'] = {
   tulis: true, peran: ['FN', 'SA'], pra: CC.unggahJob('Bukti Bayar Customer', false, CC._cekBayar),

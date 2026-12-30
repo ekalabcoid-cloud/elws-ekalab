@@ -1,6 +1,6 @@
 /* inti.js — templat aman, klien API, lapisan data (cache + tulis optimistis), sesi. */
 'use strict';
-var CFG = window.APP_CONFIG || {}, VERSI = '2.2.1';
+var CFG = window.APP_CONFIG || {}, VERSI = '2.2.2';
 var DEMO = !/^https:\/\/script\.google\.com\/|^http:\/\/localhost/.test(CFG.GAS_URL || '');
 
 /* ---------- templat HTML yang selalu meng-escape ---------- */
