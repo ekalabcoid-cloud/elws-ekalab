@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ELWS Ekalab — Integrasi Cabang</title>
+<meta name="description" content="Alur order, LHU, invoice, dan bagi hasil antara cabang dan pusat Ekalab.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#F1F3F6">
+<link rel="icon" href="ikon/logo.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="ikon/ikon-192.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="preload" href="font/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/style.css?v=2.2.0">
+<style id="gayaCetak"></style>
+</head>
+<body>
+<div id="app"></div>
+<div id="toast" aria-live="polite"></div>
+<div id="elwsPrintArea"></div>
+<script src="js/ikon.js?v=2.2.0"></script>
+<script src="js/config.js?v=2.2.0"></script>
+<script src="js/logika-rumus.js?v=2.2.0"></script>
+<script src="js/inti.js?v=2.2.0"></script>
+<script src="js/ui.js?v=2.2.0"></script>
+<script src="js/ekspor.js?v=2.2.0"></script>
+<script>
+/* Mode demo (GAS_URL kosong) memuat logika server ke peramban; mode produksi tidak memuatnya sama sekali. */
+if (DEMO) ['logika-inti', 'logika-order', 'logika-rekon', 'logika-admin', 'demo'].forEach(function (f) { document.write('<script src="js/' + f + '.js?v=2.2.0"><\/script>'); });
+</script>
+<script src="js/app.js?v=2.2.0"></script>
+<script src="js/halaman.js?v=2.2.0"></script>
+<script src="js/formulir.js?v=2.2.0"></script>
+<noscript>Aplikasi ini memerlukan JavaScript.</noscript>
+</body>
+</html>

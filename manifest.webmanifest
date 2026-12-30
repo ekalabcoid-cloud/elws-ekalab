@@ -1,0 +1,2 @@
+{ "name": "ELWS Ekalab — Integrasi Cabang", "short_name": "ELWS Ekalab", "lang": "id", "start_url": "./", "scope": "./", "display": "standalone", "background_color": "#F1F3F6", "theme_color": "#F1F3F6",
+  "icons": [{ "src": "ikon/ikon-192.png", "sizes": "192x192", "type": "image/png" }, { "src": "ikon/ikon-512.png", "sizes": "512x512", "type": "image/png" }] }
